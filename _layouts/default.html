@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }} — Malbern</title>
+<link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="{{ '/' | relative_url }}">Malbern</a>
+      <a href="{{ '/goat/' | relative_url }}">Guide Of All Things</a>
+      <a href="{{ '/python/' | relative_url }}">Python / Pythaful</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer>
+  <div class="wrap">
+    <p>Malbern — via GitHub Pages. Content is James's own words, rough drafts shared Dec 4, 2026. Nothing set in stone.</p>
+    <p><a href="https://github.com/Malbern">Malbern on GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

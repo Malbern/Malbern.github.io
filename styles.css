@@ -1,0 +1,13 @@
+/* Malbern site draft — plain static styles, no external fonts or scripts. */
+body { font-family: Georgia, 'Times New Roman', serif; line-height: 1.6; color: #1d211a; background: #f3f2ec; margin: 0; }
+main, header .wrap, footer .wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { background: #1d211a; color: #f3f2ec; padding: 18px 0; }
+header a { color: #f8e27a; }
+nav a { margin-right: 18px; }
+h1 { font-size: 2.4em; line-height: 1.1; margin: 0.4em 0 0.2em; }
+h2 { border-top: 2px solid #1d211a; padding-top: 0.6em; margin-top: 1.8em; }
+.card { background: #fff; border-radius: 12px; padding: 18px 20px; margin: 16px 0; }
+.note { background: #e1ebd0; border-radius: 12px; padding: 14px 18px; }
+.placeholder { background: #fdeadd; border-radius: 12px; padding: 14px 18px; }
+footer { margin: 40px 0 24px; color: #5d6457; font-size: 0.9em; }
+a { color: #2f55e6; }
